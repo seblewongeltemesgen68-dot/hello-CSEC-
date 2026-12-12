@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Personal Task Manager</title>
+  <link rel="stylesheet" href="CSEC.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="logo">TaskFlow</div>
+    <nav class="nav">
+      <a href="#dashboard">Dashboard</a>
+      <a href="#add-task">New Task</a>
+      <a href="#tasks">Tasks</a>
+      <a href="#categories">Categories</a>
+    </nav>
+    <div class="profile">Seble</div>
+  </header>
+
+  <main class="main">
+
+    <section id="dashboard" class="dashboard">
+      <h2>Dashboard</h2>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <p class="stat-num">12</p>
+          <p class="stat-text">Total Tasks</p>
+        </div>
+        <div class="stat-card">
+          <p class="stat-num">5</p>
+          <p class="stat-text">Pending</p>
+        </div>
+        <div class="stat-card">
+          <p class="stat-num">3</p>
+          <p class="stat-text">In Progress</p>
+        </div>
+        <div class="stat-card">
+          <p class="stat-num">4</p>
+          <p class="stat-text">Completed</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="middle-grid">
+
+      <section id="add-task" class="form-card">
+        <h2>Create Task</h2>
+        <form class="task-form">
+          <div class="form-group">
+            <label for="title">Task Title</label>
+            <input type="text" id="title" name="title" placeholder="Enter task title">
+          </div>
+
+          <div class="form-group">
+            <label for="desc">Description</label>
+            <textarea id="desc" name="desc" rows="3" placeholder="Enter details"></textarea>
+          </div>
+
+          <div class="two-cols">
+            <div class="form-group">
+              <label for="category">Category</label>
+              <select id="category" name="category">
+                <option value="study">Study</option>
+                <option value="coding">Coding</option>
+                <option value="personal">Personal</option>
+                <option value="health">Health</option>
+                <option value="errands">Errands</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="priority">Priority</label>
+              <select id="priority" name="priority">
+                <option value="low">Low</option>
+                <option value="medium">Medium</option>
+                <option value="high">High</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="date">Due Date</label>
+            <input type="date" id="date" name="date">
+          </div>
+
+          <button type="submit" class="btn-add">Add Task</button>
+        </form>
+      </section>
+
+      <section id="tasks" class="tasks-card">
+        <h2>Task List</h2>
+
+        <div class="filter-box">
+          <input type="text" class="search-box" placeholder="Search tasks...">
+          <select class="select-box">
+            <option>All Categories</option>
+            <option>Study</option>
+            <option>Coding</option>
+            <option>Personal</option>
+            <option>Health</option>
+            <option>Errands</option>
+          </select>
+          <select class="select-box">
+            <option>All Status</option>
+            <option>Pending</option>
+            <option>In Progress</option>
+            <option>Completed</option>
+          </select>
+        </div>
+
+        <div class="task-list">
+          <div class="task-item">
+            <div class="badges">
+              <span class="badge p-high">High</span>
+              <span class="badge s-progress">In Progress</span>
+            </div>
+            <h3>Style Navbar</h3>
+            <p class="task-desc">Use flexbox for the header and links.</p>
+            <p class="task-info">Coding · Dec 15</p>
+            <div class="actions">
+              <button type="button" class="btn-edit">Edit</button>
+              <button type="button" class="btn-delete">Delete</button>
+            </div>
+          </div>
+
+          <div class="task-item">
+            <div class="badges">
+              <span class="badge p-medium">Medium</span>
+              <span class="badge s-pending">Pending</span>
+            </div>
+            <h3>Practice CSS Grid</h3>
+            <p class="task-desc">Arrange dashboard cards in a grid.</p>
+            <p class="task-info">Study · Dec 16</p>
+            <div class="actions">
+              <button type="button" class="btn-edit">Edit</button>
+              <button type="button" class="btn-delete">Delete</button>
+            </div>
+          </div>
+
+          <div class="task-item done-task">
+            <div class="badges">
+              <span class="badge p-low">Low</span>
+              <span class="badge s-done">Completed</span>
+            </div>
+            <h3>Make GitHub Repo</h3>
+            <p class="task-desc">Create folder and push HTML file.</p>
+            <p class="task-info">Coding · Dec 10</p>
+            <div class="actions">
+              <button type="button" class="btn-edit">Edit</button>
+              <button type="button" class="btn-delete">Delete</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </div>
+
+    <section id="categories" class="categories">
+      <h2>Categories</h2>
+      <div class="cat-grid">
+        <div class="cat-box c-study">
+          <h3>Study</h3>
+          <p>4 tasks</p>
+        </div>
+        <div class="cat-box c-coding">
+          <h3>Coding</h3>
+          <p>3 tasks</p>
+        </div>
+        <div class="cat-box c-personal">
+          <h3>Personal</h3>
+          <p>2 tasks</p>
+        </div>
+        <div class="cat-box c-health">
+          <h3>Health</h3>
+          <p>2 tasks</p>
+        </div>
+        <div class="cat-box c-errands">
+          <h3>Errands</h3>
+          <p>1 task</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>TaskFlow · Personal Task Manager</p>
+    <p>CSS Bootcamp Session 2</p>
+  </footer>
+
+</body>
+</html>
